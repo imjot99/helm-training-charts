@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: 1.27.0
+    created: "2026-06-10T16:05:52.241792624+01:00"
+    description: A helm chart for deploying NGINX
+    digest: 62fad09abcaa0dd5ac1373b9f54122239e39d54101577ed5b4c7c99d80066d8c
+    name: nginx
+    type: application
+    urls:
+    - nginx-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-10T16:05:52.241000394+01:00"
